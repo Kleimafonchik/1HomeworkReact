@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Jura:wght@300..700&family=Poiret+One&family=Rubik+Wet+Paint&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: #222;
+  font-family: 'Poiret One', cursive;
+}
+/* Header */
+header{
+  background-color: #333;
+  display: flex;
+  justify-content: center;
+  height: 50px;
+  align-items: center;
+  h1{
+    font-size: 22px;
+    margin-bottom: 5px;
+    font-family: "Jura", sans-serif;
+  }
+  .header-item{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #5a4e4e;
+    width: 290px;
+    height: 50px;
+    &:hover{
+      background-color: rgba(90, 78, 78, 0.8);
+      cursor: pointer;
+    }
+  }
+}
+#one{
+  background-color: rgba(90, 78, 78, 0.5);
+}
+
+/* Main1 */
+.sec1{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  h1{
+    font-family: "Rubik Wet Paint", system-ui;
+    font-weight: 300;
+    font-size: 55px;
+    color: #d11414;
+    margin: 20px;
+  }
+  h2{
+    color: #882f2f;
+    font-size: 25px;
+    margin-top: 5px;
+  }
+  h3{
+    font-size: 20px;
+    color: #612020;
+  }
+  span{
+    color: #a72323;
+  }
+  img{
+    width: 495px;
+    height: 694px;
+  }
+}
